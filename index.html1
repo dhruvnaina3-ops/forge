@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forge | Premium AI-Powered Website Development</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+        :root {
+            --primary: #8b5cf6;
+            --secondary: #06b6d4;
+            --bg-dark: #030712;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-dark);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism Classes */
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+        }
+
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+        }
+
+        /* Background Animated Mesh */
+        .bg-mesh {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(139, 92, 246, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(6, 182, 212, 0.15) 0%, transparent 40%);
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-anim { animation: float 6s ease-in-out infinite; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #030712; }
+        ::-webkit-scrollbar-thumb { background: #312e81; border-radius: 10px; }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #a78bfa, #22d3ee);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-mesh"></div>
+
+    <nav class="fixed w-full z-50 top-0 left-0 glass border-t-0 border-x-0 rounded-none px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-2 group cursor-pointer">
+            <div class="w-10 h-10 bg-gradient-to-br from-purple-600 to-cyan-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300 neon-glow">
+                <i data-lucide="zap" class="text-white fill-white"></i>
+            </div>
+            <span class="text-2xl font-extrabold tracking-tighter uppercase">Forge</span>
+        </div>
+        
+        <div class="hidden md:flex gap-8 text-sm font-medium text-gray-400">
+            <a href="#home" class="hover:text-cyan-400 transition-colors">Home</a>
+            <a href="#service" class="hover:text-cyan-400 transition-colors">Service</a>
+            <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+            <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+        </div>
+
+        <a href="#contact" class="bg-white text-black px-6 py-2 rounded-full font-bold text-sm hover:bg-cyan-400 transition-all duration-300 hover:scale-105">
+            Get Started
+        </a>
+    </nav>
+
+    <section id="home" class="relative pt-40 pb-20 px-6 flex flex-col items-center text-center overflow-hidden">
+        <div class="absolute -top-24 w-96 h-96 bg-purple-600/20 blur-[120px]"></div>
+        
+        <h1 class="text-5xl md:text-7xl font-extrabold max-w-4xl leading-tight mb-6" data-aos="fade-up">
+            We Build High-Converting <br> <span class="gradient-text">Websites for Modern</span> Businesses
+        </h1>
+        
+        <p class="text-gray-400 text-lg md:text-xl max-w-2xl mb-10" data-aos="fade-up" data-aos-delay="100">
+            Forge combines elite design with AI-accelerated engineering to deliver professional, lightning-fast digital experiences in record time.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4" data-aos="fade-up" data-aos-delay="200">
+            <button class="px-8 py-4 bg-purple-600 rounded-xl font-bold hover:bg-purple-700 transition-all neon-glow flex items-center gap-2">
+                Book a Demo <i data-lucide="calendar" class="w-5 h-5"></i>
+            </button>
+            <button class="px-8 py-4 glass rounded-xl font-bold hover:bg-white/10 transition-all">
+                View Service
+            </button>
+        </div>
+
+        <div class="mt-20 glass p-4 float-anim" data-aos="zoom-in" data-aos-delay="400">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200" alt="Dashboard" class="rounded-lg shadow-2xl opacity-80 hover:opacity-100 transition-opacity">
+        </div>
+    </section>
+
+    <section class="py-12 border-y border-white/5 bg-white/5">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-xs uppercase tracking-[0.3em] text-gray-500 mb-8">Trusted by innovators at</p>
+            <div class="flex flex-wrap justify-center gap-12 opacity-40 grayscale hover:grayscale-0 transition-all">
+                <div class="flex items-center gap-2 text-xl font-bold"><i data-lucide="layers"></i> TECHFLOW</div>
+                <div class="flex items-center gap-2 text-xl font-bold"><i data-lucide="cpu"></i> NEXUS AI</div>
+                <div class="flex items-center gap-2 text-xl font-bold"><i data-lucide="shield"></i> SENTINEL</div>
+                <div class="flex items-center gap-2 text-xl font-bold"><i data-lucide="database"></i> DATACORE</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="service" class="py-24 px-6 container mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Mastering One Craft</h2>
+            <p class="text-gray-400">We don't do everything. We just build the best websites on the planet.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass p-8 hover:-translate-y-2 transition-all duration-300 group hover:border-purple-500/50" data-aos="fade-up">
+                <div class="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-purple-500 transition-colors">
+                    <i data-lucide="layout" class="text-purple-400 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Modern UI/UX</h3>
+                <p class="text-gray-400 text-sm">Visually stunning interfaces designed to keep users engaged and clicking.</p>
+            </div>
+            <div class="glass p-8 hover:-translate-y-2 transition-all duration-300 group hover:border-cyan-500/50" data-aos="fade-up" data-aos-delay="100">
+                <div class="w-12 h-12 bg-cyan-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cyan-500 transition-colors">
+                    <i data-lucide="zap" class="text-cyan-400 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Extreme Speed</h3>
+                <p class="text-gray-400 text-sm">Performance-first development ensuring sub-second load times across all devices.</p>
+            </div>
+            <div class="glass p-8 hover:-translate-y-2 transition-all duration-300 group hover:border-purple-500/50" data-aos="fade-up" data-aos-delay="200">
+                <div class="w-12 h-12 bg-purple-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-purple-500 transition-colors">
+                    <i data-lucide="search" class="text-purple-400 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">SEO Optimized</h3>
+                <p class="text-gray-400 text-sm">Clean semantic code that makes search engines fall in love with your business.</p>
+            </div>
+            <div class="glass p-8 hover:-translate-y-2 transition-all duration-300 group hover:border-cyan-500/50" data-aos="fade-up" data-aos-delay="300">
+                <div class="w-12 h-12 bg-cyan-500/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cyan-500 transition-colors">
+                    <i data-lucide="trending-up" class="text-cyan-400 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Conversion Focused</h3>
+                <p class="text-gray-400 text-sm">Strategic layouts designed to turn casual visitors into loyal paying customers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white/5 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">The Forge Process</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-right">
+                    <div class="text-6xl font-black opacity-10 mb-[-20px]">01</div>
+                    <h4 class="text-xl font-bold mb-2">Consultation</h4>
+                    <p class="text-gray-400 text-sm">We dive deep into your brand goals and user needs.</p>
+                </div>
+                <div class="text-center" data-aos="fade-right" data-aos-delay="100">
+                    <div class="text-6xl font-black opacity-10 mb-[-20px]">02</div>
+                    <h4 class="text-xl font-bold mb-2">Design & Build</h4>
+                    <p class="text-gray-400 text-sm">Our AI-human hybrid team crafts your custom site.</p>
+                </div>
+                <div class="text-center" data-aos="fade-right" data-aos-delay="200">
+                    <div class="text-6xl font-black opacity-10 mb-[-20px]">03</div>
+                    <h4 class="text-xl font-bold mb-2">Review</h4>
+                    <p class="text-gray-400 text-sm">Polishing every pixel until it's absolutely perfect.</p>
+                </div>
+                <div class="text-center" data-aos="fade-right" data-aos-delay="300">
+                    <div class="text-6xl font-black opacity-10 mb-[-20px]">04</div>
+                    <h4 class="text-xl font-bold mb-2">Launch</h4>
+                    <p class="text-gray-400 text-sm">Deployment to ultra-fast global edge servers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 container mx-auto px-6">
+        <div class="glass p-12 flex flex-col md:flex-row items-center gap-12 border-none">
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold mb-6">Forging the Future <br> of the Web</h2>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                    At Forge, we believe a website is more than just a digital business card—it's your most powerful employee. Based in the heart of the tech revolution, we've ditched the slow, traditional agency model.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-cyan-400"></i> Premium quality over quantity</li>
+                    <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-cyan-400"></i> Future-proof tech stack (React, Next.js, AI)</li>
+                    <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-cyan-400"></i> Transparent communication</li>
+                </ul>
+            </div>
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <div class="p-6 glass bg-purple-500/5 text-center">
+                    <div class="text-3xl font-bold text-white mb-1">150+</div>
+                    <div class="text-xs text-gray-500">PROJECTS BUILT</div>
+                </div>
+                <div class="p-6 glass bg-cyan-500/5 text-center">
+                    <div class="text-3xl font-bold text-white mb-1">99.9%</div>
+                    <div class="text-xs text-gray-500">UPTIME RATE</div>
+                </div>
+                <div class="p-6 glass bg-cyan-500/5 text-center">
+                    <div class="text-3xl font-bold text-white mb-1">4.9/5</div>
+                    <div class="text-xs text-gray-500">CLIENT RATING</div>
+                </div>
+                <div class="p-6 glass bg-purple-500/5 text-center">
+                    <div class="text-3xl font-bold text-white mb-1">24/7</div>
+                    <div class="text-xs text-gray-500">TECH SUPPORT</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 container mx-auto px-6 max-w-4xl">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4">Let's Build Your Website</h2>
+            <p class="text-gray-400">Ready to transform your digital presence? Send us a message.</p>
+        </div>
+        
+        <form class="space-y-6 glass p-8 md:p-12 border-purple-500/20">
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Name</label>
+                    <input type="text" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-cyan-400 transition-colors" placeholder="John Doe">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Email</label>
+                    <input type="email" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-cyan-400 transition-colors" placeholder="john@company.com">
+                </div>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-400 mb-2">Business Name</label>
+                <input type="text" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-cyan-400 transition-colors" placeholder="Forge Inc.">
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-400 mb-2">Project Details</label>
+                <textarea rows="4" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-cyan-400 transition-colors" placeholder="Tell us about your dream website..."></textarea>
+            </div>
+            <button class="w-full py-4 bg-gradient-to-r from-purple-600 to-cyan-500 rounded-lg font-bold text-lg hover:opacity-90 transition-opacity neon-glow">
+                Send Message
+            </button>
+        </form>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-purple-600 rounded flex items-center justify-center">
+                    <i data-lucide="zap" class="w-4 h-4 text-white fill-white"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tighter uppercase">Forge</span>
+            </div>
+            
+            <div class="flex gap-8 text-sm text-gray-500">
+                <a href="#" class="hover:text-white transition-colors">Privacy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms</a>
+                <a href="#" class="hover:text-white transition-colors">Twitter</a>
+                <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+            </div>
+
+            <p class="text-sm text-gray-600">© 2026 Forge Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-out-quad'
+        });
+
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.background = 'rgba(3, 7, 18, 0.8)';
+            } else {
+                nav.style.background = 'rgba(255, 255, 255, 0.03)';
+            }
+        });
+    </script>
+</body>
+</html>
